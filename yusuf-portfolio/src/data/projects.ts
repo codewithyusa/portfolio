@@ -1,6 +1,17 @@
 import type { Project } from "../types";
 
 export const projects: Project[] = [
+    {
+    id: "cinema",
+    label: "CINEMA",
+    title: "YUSA CINEMA (Mobile App)",
+    description:
+      "A full-stack cinema booking app with seat holds, VIP seats, Chapa payments, QR tickets, a staff scanner and an admin panel.",
+    tags: ["React Native", "NestJS", "TypeScript", "SQLite"],
+    gradient: "linear-gradient(135deg, #e50914, #3b0a1a)",
+    image: "/projects/yusa-cinema.jpg",
+    links: [{ label: "GitHub", href: "https://github.com/codewithyusa/cinema" }],
+  },
   {
     id: "tms",
     label: "TMS",

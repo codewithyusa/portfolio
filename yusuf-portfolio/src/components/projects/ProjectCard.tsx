@@ -10,7 +10,7 @@ function ProjectCard({ label, title, description, tags, gradient, image, links }
   return (
     <article className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface transition duration-300 hover:-translate-y-1.5 hover:border-accent hover:shadow-xl">
       <div
-        className="relative grid h-52 place-items-center overflow-hidden text-5xl font-extrabold tracking-tight text-white"
+        className="relative grid aspect-[1600/970] place-items-center overflow-hidden text-5xl font-extrabold tracking-tight text-white"
         style={image ? undefined : { background: gradient }}
       >
         {image ? (
